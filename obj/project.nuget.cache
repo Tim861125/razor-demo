@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "0ahMTkHmQ4p1OAzCMhON2aDaPNr0ae3cAvHVVGWn/HuSFxkw+QSvGfKUw5e/yOM5YQMNtp1s8JCw39z9vZTtfw==",
+  "success": true,
+  "projectFilePath": "/home/wuxin.ding/Practice/razor-demo/razor-demo.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1803",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "You are running the 'restore' operation with an 'HTTP' source, 'http://teamserver.ltc:8080/LTCNuget/nuget/'. Non-HTTPS access will be removed in a future version. Consider migrating to an 'HTTPS' source."
+    }
+  ]
+}
